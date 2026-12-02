@@ -285,6 +285,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/0032-longest-valid-parentheses) |
+| [0131-palindrome-partitioning](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/0131-palindrome-partitioning) |
 | [0187-repeated-dna-sequences](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/0187-repeated-dna-sequences) |
 | [0242-valid-anagram](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/0242-valid-anagram) |
 | [0301-remove-invalid-parentheses](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/0301-remove-invalid-parentheses) |
@@ -437,6 +438,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0118-pascals-triangle](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0131-palindrome-partitioning](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/0131-palindrome-partitioning) |
 | [0152-maximum-product-subarray](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/0152-maximum-product-subarray) |
 | [0392-is-subsequence](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/0392-is-subsequence) |
 | [0410-split-array-largest-sum](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/0410-split-array-largest-sum) |
@@ -512,6 +514,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0077-combinations](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/0077-combinations) |
 | [0078-subsets](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/0090-subsets-ii) |
+| [0131-palindrome-partitioning](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/0131-palindrome-partitioning) |
 | [0216-combination-sum-iii](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/0216-combination-sum-iii) |
 | [0301-remove-invalid-parentheses](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/0301-remove-invalid-parentheses) |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
