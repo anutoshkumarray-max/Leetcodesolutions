@@ -82,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0073-set-matrix-zeroes](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/0074-search-a-2d-matrix) |
 | [0078-subsets](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/0079-word-search) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/0088-merge-sorted-array) |
 | [0090-subsets-ii](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/0090-subsets-ii) |
@@ -285,6 +286,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/0032-longest-valid-parentheses) |
+| [0079-word-search](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/0079-word-search) |
 | [0131-palindrome-partitioning](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/0131-palindrome-partitioning) |
 | [0187-repeated-dna-sequences](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/0187-repeated-dna-sequences) |
 | [0242-valid-anagram](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/0242-valid-anagram) |
@@ -462,6 +464,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0059-spiral-matrix-ii](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/0059-spiral-matrix-ii) |
 | [0073-set-matrix-zeroes](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/0074-search-a-2d-matrix) |
+| [0079-word-search](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/0079-word-search) |
 | [0240-search-a-2d-matrix-ii](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/0240-search-a-2d-matrix-ii) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0463-island-perimeter](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/0463-island-perimeter) |
@@ -513,6 +516,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0040-combination-sum-ii](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/0040-combination-sum-ii) |
 | [0077-combinations](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/0077-combinations) |
 | [0078-subsets](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/0090-subsets-ii) |
 | [0131-palindrome-partitioning](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/0131-palindrome-partitioning) |
 | [0216-combination-sum-iii](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/0216-combination-sum-iii) |
@@ -574,6 +578,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0079-word-search](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/0079-word-search) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0463-island-perimeter](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/0463-island-perimeter) |
 ## Tree
