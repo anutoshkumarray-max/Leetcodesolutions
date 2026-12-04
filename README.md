@@ -298,6 +298,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0451-sort-characters-by-frequency](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/0451-sort-characters-by-frequency) |
 | [0541-reverse-string-ii](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/0541-reverse-string-ii) |
 | [0678-valid-parenthesis-string](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/0678-valid-parenthesis-string) |
+| [0784-letter-case-permutation](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/0784-letter-case-permutation) |
 | [0856-score-of-parentheses](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
@@ -385,6 +386,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/0287-find-the-duplicate-number) |
 | [0389-find-the-difference](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/0389-find-the-difference) |
+| [0784-letter-case-permutation](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/0784-letter-case-permutation) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 ## Two Pointers
@@ -523,6 +525,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0131-palindrome-partitioning](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/0131-palindrome-partitioning) |
 | [0216-combination-sum-iii](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/0216-combination-sum-iii) |
 | [0301-remove-invalid-parentheses](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/0301-remove-invalid-parentheses) |
+| [0784-letter-case-permutation](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/0784-letter-case-permutation) |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 ## Binary Indexed Tree
 |  |
