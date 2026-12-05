@@ -310,6 +310,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2129-capitalize-the-title](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/2129-capitalize-the-title) |
 | [2418-sort-the-people](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/2418-sort-the-people) |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Divide and Conquer
 |  |
@@ -424,6 +425,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Recursion
 |  |
 | ------- |
@@ -461,6 +463,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0867-transpose-matrix](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/0867-transpose-matrix) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/2149-rearrange-array-elements-by-sign) |
 | [3028-ant-on-the-boundary](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/3028-ant-on-the-boundary) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Matrix
 |  |
 | ------- |
