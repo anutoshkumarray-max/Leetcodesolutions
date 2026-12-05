@@ -535,6 +535,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0301-remove-invalid-parentheses](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/0301-remove-invalid-parentheses) |
 | [0526-beautiful-arrangement](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/0526-beautiful-arrangement) |
 | [0784-letter-case-permutation](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/0784-letter-case-permutation) |
+| [0967-numbers-with-same-consecutive-differences](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/0967-numbers-with-same-consecutive-differences) |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 ## Binary Indexed Tree
 |  |
@@ -565,6 +566,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0301-remove-invalid-parentheses](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/0301-remove-invalid-parentheses) |
 | [0463-island-perimeter](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/0463-island-perimeter) |
+| [0967-numbers-with-same-consecutive-differences](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/0967-numbers-with-same-consecutive-differences) |
 ## Sliding Window
 |  |
 | ------- |
