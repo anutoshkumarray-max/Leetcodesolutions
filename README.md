@@ -193,6 +193,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1207-unique-number-of-occurrences](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/1207-unique-number-of-occurrences) |
 | [1248-count-number-of-nice-subarrays](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/1248-count-number-of-nice-subarrays) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/1394-find-lucky-integer-in-an-array) |
+| [1593-split-a-string-into-the-max-number-of-unique-substrings](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/1593-split-a-string-into-the-max-number-of-unique-substrings) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
 | [2094-finding-3-digit-even-numbers](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/2094-finding-3-digit-even-numbers) |
@@ -305,6 +306,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
+| [1593-split-a-string-into-the-max-number-of-unique-substrings](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/1593-split-a-string-into-the-max-number-of-unique-substrings) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
@@ -536,6 +538,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0526-beautiful-arrangement](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/0526-beautiful-arrangement) |
 | [0784-letter-case-permutation](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/0784-letter-case-permutation) |
 | [0967-numbers-with-same-consecutive-differences](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/0967-numbers-with-same-consecutive-differences) |
+| [1593-split-a-string-into-the-max-number-of-unique-substrings](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/1593-split-a-string-into-the-max-number-of-unique-substrings) |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 ## Binary Indexed Tree
 |  |
