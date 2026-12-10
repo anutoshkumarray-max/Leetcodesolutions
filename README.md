@@ -78,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/0054-spiral-matrix) |
+| [0055-jump-game](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/0055-jump-game) |
 | [0059-spiral-matrix-ii](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/0059-spiral-matrix-ii) |
 | [0073-set-matrix-zeroes](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/0074-search-a-2d-matrix) |
@@ -379,6 +380,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/0055-jump-game) |
 | [0134-gas-station](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/0134-gas-station) |
 | [0410-split-array-largest-sum](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/0410-split-array-largest-sum) |
 | [0678-valid-parenthesis-string](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/0678-valid-parenthesis-string) |
@@ -460,6 +462,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/0032-longest-valid-parentheses) |
 | [0053-maximum-subarray](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/0053-maximum-subarray) |
+| [0055-jump-game](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/0055-jump-game) |
 | [0118-pascals-triangle](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
