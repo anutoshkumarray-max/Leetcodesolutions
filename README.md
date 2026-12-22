@@ -287,6 +287,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1741-find-total-time-spent-by-each-employee](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/1741-find-total-time-spent-by-each-employee) |
 | [1757-recyclable-and-low-fat-products](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/1757-recyclable-and-low-fat-products) |
 | [1873-calculate-special-bonus](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/1873-calculate-special-bonus) |
+| [1965-employees-with-missing-information](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/1965-employees-with-missing-information) |
 | [2356-number-of-unique-subjects-taught-by-each-teacher](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/2356-number-of-unique-subjects-taught-by-each-teacher) |
 ## String
 |  |
