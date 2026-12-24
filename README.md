@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0050-powx-n](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/0050-powx-n) |
 | [0069-sqrtx](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/0069-sqrtx) |
 | [0268-missing-number](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/0319-bulb-switcher) |
 | [0367-valid-perfect-square](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/0367-valid-perfect-square) |
 | [0412-fizz-buzz](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/0412-fizz-buzz) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -672,4 +673,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/0005-longest-palindromic-substring) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/anutoshkumarray-max/Leetcodesolutions/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
