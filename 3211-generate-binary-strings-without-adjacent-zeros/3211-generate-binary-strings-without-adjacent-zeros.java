@@ -1,17 +1,17 @@
 class Solution {
     public List<String> validStrings(int n) {
         List<String> ans = new ArrayList<>();
-        solve(n,"",ans);
+        solve("",ans,n,'1');
         return ans;
     }
-    public void solve(int n,String s,List<String> ans){
+    private void solve(String s,List<String> ans,int n,char prev){
         if(s.length()==n){
             ans.add(s);
             return;
         }
-        solve(n,s+'1',ans);
-        if(s.length()==0 || s.charAt(s.length()-1)!='0'){
-            solve(n,s+'0',ans);
+        solve(s+'1',ans,n,'1');
+        if(prev!='0'){
+            solve(s+'0',ans,n,'0');
         }
     }
 }
